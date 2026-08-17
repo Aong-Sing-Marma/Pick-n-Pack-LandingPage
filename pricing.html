@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Pricing - PicknPack</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand" aria-label="PicknPack home">
+          <img
+            src="assets/logo_icon (1).png"
+            alt="PicknPack icon"
+            class="brand-icon"
+          />
+          <span class="brand-name"
+            ><span class="brand-name--dark">Pickn</span
+            ><span class="brand-name--blue">Pack</span></span
+          >
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+          aria-controls="nav-actions"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-actions" id="nav-actions">
+          <nav class="main-nav" aria-label="Primary">
+            <a href="index.html">Home</a>
+            <a href="features.html">Features</a>
+            <a href="solutions.html">Solutions</a>
+            <a href="pricing.html" class="active">Pricing</a>
+            <div class="nav-item nav-dropdown">
+              <a
+                href="#"
+                class="has-dropdown"
+                aria-haspopup="true"
+                aria-expanded="false"
+                >Resources <span class="chevron">⌄</span></a
+              >
+              <div class="dropdown-menu">
+                <a href="blog.html">Blog</a>
+              </div>
+            </div>
+            <div class="nav-item nav-dropdown">
+              <a
+                href="#"
+                class="has-dropdown"
+                aria-haspopup="true"
+                aria-expanded="false"
+                >Company<span class="chevron">⌄</span></a
+              >
+              <div class="dropdown-menu">
+                <a href="integration.html">Integrations</a>
+              </div>
+            </div>
+          </nav>
+
+          <a href="#" class="demo-btn">Book a Demo</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- // Book a Demo Popover toaster message// -->
+
+    <div class="demo-popover-overlay" id="demoOverlay"></div>
+
+    <div class="demo-popover" id="demoPopover">
+      <div class="demo-popover-header">
+        <h3>Book a Demo</h3>
+        <button
+          type="button"
+          class="demo-popover-close"
+          id="demoPopoverClose"
+          aria-label="Close"
+        >
+          &times;
+        </button>
+      </div>
+
+      <form class="demo-popover-form" id="demoForm">
+        <div class="demo-field">
+          <label for="demoName">Name</label>
+          <input
+            type="text"
+            id="demoName"
+            name="name"
+            placeholder="Your full name"
+            required
+          />
+        </div>
+
+        <div class="demo-field">
+          <label for="demoEmail">Email</label>
+          <input
+            type="email"
+            id="demoEmail"
+            name="email"
+            placeholder="you@company.com"
+            required
+          />
+        </div>
+
+        <div class="demo-field">
+          <label for="demoLocation">Location</label>
+          <input
+            type="text"
+            id="demoLocation"
+            name="location"
+            placeholder="City, Country"
+          />
+        </div>
+
+        <div class="demo-field">
+          <label for="demoMessage">Message</label>
+          <textarea
+            id="demoMessage"
+            name="message"
+            rows="4"
+            placeholder="Tell us a bit about what you're looking for..."
+          ></textarea>
+        </div>
+
+        <button type="submit" class="demo-popover-submit">Request Demo</button>
+      </form>
+    </div>
+
+    <section class="pricing-hero">
+      <div class="pricing-hero-inner">
+        <h1 class="pricing-heading">Simple, Transparent Pricing</h1>
+        <p class="pricing-subtext">
+          No hidden fees. No setup charges. All features included.
+        </p>
+
+        <div class="pricing-toggle">
+          <span class="pricing-toggle-label">Monthly</span>
+          <button
+            type="button"
+            class="pricing-switch"
+            id="pricingSwitch"
+            role="switch"
+            aria-checked="false"
+            aria-label="Toggle annual billing"
+          >
+            <span class="pricing-switch-knob"></span>
+          </button>
+          <span class="pricing-toggle-label"
+            >Annual <span class="pricing-save">(Save 15%)</span></span
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing-plans-section">
+      <div class="pricing-plans">
+        <div class="pricing-plan-card">
+          <h3 class="plan-name">1 User</h3>
+          <div class="plan-price">$50<span>/month</span></div>
+          <p class="plan-desc">Perfect for small teams getting started.</p>
+
+          <ul class="plan-features">
+            <li>All Features Included</li>
+            <li>1 User</li>
+            <li>Email Support</li>
+            <li>Mobile Access</li>
+          </ul>
+
+          <a href="#" class="plan-cta plan-cta--outline">Get Started</a>
+        </div>
+
+        <div class="pricing-plan-card pricing-plan-card--featured">
+          <h3 class="plan-name">5 Users</h3>
+          <div class="plan-price">$100<span>/month</span></div>
+          <p class="plan-desc">Great for growing teams.</p>
+
+          <ul class="plan-features">
+            <li>All Features Included</li>
+            <li>5 Users</li>
+            <li>Priority Support</li>
+            <li>Mobile Access</li>
+            <li>Custom Workflows</li>
+          </ul>
+
+          <a href="#" class="plan-cta plan-cta--filled">Get Started</a>
+        </div>
+
+        <div class="pricing-plan-card">
+          <h3 class="plan-name">Enterprise</h3>
+          <div class="plan-price plan-price--text">Custom Quote</div>
+          <p class="plan-desc">For large teams &amp; advanced needs.</p>
+
+          <ul class="plan-features">
+            <li>All Features Included</li>
+            <li>Unlimited Users</li>
+            <li>Dedicated Support</li>
+            <li>Custom Integrations</li>
+            <li>SLA &amp; Onboarding</li>
+          </ul>
+
+          <a href="contact.html" class="plan-cta plan-cta--outline">Contact Us</a>
+        </div>
+      </div>
+
+      <div class="pricing-footnote">
+        <span class="pricing-footnote-icon">
+          <svg viewBox="0 0 24 24" fill="none">
+            <rect
+              x="4"
+              y="7"
+              width="16"
+              height="13"
+              rx="2"
+              stroke="currentColor"
+              stroke-width="1.6"
+            />
+            <path
+              d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
+              stroke="currentColor"
+              stroke-width="1.6"
+            />
+          </svg>
+        </span>
+        No installation fees. Cancel anytime.
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <img
+              src="assets/logo_icon (1).png"
+              alt="PicknPack icon"
+              class="footer-logo-icon"
+            />
+            <span class="footer-logo-text">PicknPack</span>
+          </a>
+          <p class="footer-desc">
+            The all-in-one platform to automate inventory, production, and
+            operations for manufacturers and 3PLs.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Pages</h4>
+          <a href="features.html">Features</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="blog.html">Blogs</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Solutions</h4>
+          <a href="#">Manufacturers</a>
+          <a href="#">3PL Providers</a>
+          <a href="#">Co-Packers</a>
+          <a href="#">D2C Brands</a>
+          <a href="#">Distributors</a>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Company</h4>
+          <a href="about_us.html">About Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Connect</h4>
+          <div class="footer-social">
+            <a href="#" class="footer-social-icon" aria-label="X (Twitter)">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231ZM17.083 19.77h1.833L7.084 4.126H5.117Z"
+                />
+              </svg>
+            </a>
+            <a href="#" class="footer-social-icon" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect
+                  x="3"
+                  y="3"
+                  width="18"
+                  height="18"
+                  rx="5"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                />
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="4"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                />
+                <circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" />
+              </svg>
+            </a>
+            <a href="#" class="footer-social-icon" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M14 21v-7h2.5l.5-3.2h-3V8.6c0-.9.3-1.6 1.7-1.6H17V4.1C16.6 4 15.6 4 14.5 4 12 4 10.3 5.5 10.3 8.2v2.6H8V14h2.3v7Z"
+                />
+              </svg>
+            </a>
+            <a href="#" class="footer-social-icon" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M6.94 8.5H3.56V20h3.38ZM5.25 3.5a1.96 1.96 0 1 0 0 3.92 1.96 1.96 0 0 0 0-3.92ZM20.5 20v-6.4c0-3.43-1.83-5.03-4.27-5.03-1.97 0-2.85 1.08-3.34 1.84V8.5H9.5c.05 1 0 11.5 0 11.5h3.39v-6.42c0-.34.02-.69.13-.94.27-.68.9-1.38 1.95-1.38 1.38 0 1.93 1.05 1.93 2.58V20Z"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-bottom">© 2026 PicknPack. All rights reserved.</div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

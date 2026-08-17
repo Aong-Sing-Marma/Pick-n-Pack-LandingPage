@@ -1,0 +1,1183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>PicknPack LandingPage</title>
+  </head>
+
+  <body>
+        <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand" aria-label="PicknPack home">
+          <img
+            src="assets/logo_icon (1).png"
+            alt="PicknPack icon"
+            class="brand-icon"
+          />
+          <span class="brand-name"
+            ><span class="brand-name--dark">Pickn</span
+            ><span class="brand-name--blue">Pack</span></span
+          >
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+          aria-controls="nav-actions"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-actions" id="nav-actions">
+          <nav class="main-nav" aria-label="Primary">
+            <a href="index.html" class="active">Home</a>
+            <a href="features.html">Features</a>
+            <a href="solutions.html">Solutions</a>
+            <a href="pricing.html">Pricing</a>
+            <div class="nav-item nav-dropdown">
+              <a
+                href="#"
+                class="has-dropdown"
+                aria-haspopup="true"
+                aria-expanded="false"
+                >Resources <span class="chevron">⌄</span></a
+              >
+              <div class="dropdown-menu">
+                <a href="blog.html">Blog</a>
+              </div>
+            </div>
+            <div class="nav-item nav-dropdown">
+              <a
+                href="#"
+                class="has-dropdown"
+                aria-haspopup="true"
+                aria-expanded="false"
+                >Company<span class="chevron">⌄</span></a
+              >
+              <div class="dropdown-menu">
+                <a href="integration.html">Integrations</a>
+              </div>
+            </div>
+          </nav>
+
+          <a href="#" class="demo-btn">Book a Demo</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- // Book a Demo Popover// -->
+
+    <div class="demo-popover-overlay" id="demoOverlay"></div>
+
+    <div class="demo-popover" id="demoPopover">
+      <div class="demo-popover-header">
+        <h3>Book a Demo</h3>
+        <button
+          type="button"
+          class="demo-popover-close"
+          id="demoPopoverClose"
+          aria-label="Close"
+        >
+          &times;
+        </button>
+      </div>
+
+      <form class="demo-popover-form" id="demoForm">
+        <div class="demo-field">
+          <label for="demoName">Name</label>
+          <input
+            type="text"
+            id="demoName"
+            name="name"
+            placeholder="Your full name"
+            required
+          />
+        </div>
+
+        <div class="demo-field">
+          <label for="demoEmail">Email</label>
+          <input
+            type="email"
+            id="demoEmail"
+            name="email"
+            placeholder="you@company.com"
+            required
+          />
+        </div>
+
+        <div class="demo-field">
+          <label for="demoLocation">Location</label>
+          <input
+            type="text"
+            id="demoLocation"
+            name="location"
+            placeholder="City, Country"
+          />
+        </div>
+
+        <div class="demo-field">
+          <label for="demoMessage">Message</label>
+          <textarea
+            id="demoMessage"
+            name="message"
+            rows="4"
+            placeholder="Tell us a bit about what you're looking for..."
+          ></textarea>
+        </div>
+
+        <button type="submit" class="demo-popover-submit">Request Demo</button>
+      </form>
+    </div>
+
+    <!-- // Hero Section // -->
+
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-left">
+          <h1 class="hero-heading">
+            Your Manufacturing.<br />
+            Your Workflow.<br />
+            <span class="hero-heading--blue">Your Way.</span>
+          </h1>
+          <p class="hero-subtext">
+            PicknPack is a smart, easy-to-use IMS/WMS that automates inventory,
+            production, orders, and team management.
+          </p>
+
+          <div class="benefit-cards">
+            <div class="benefit-card">
+              <span class="benefit-icon benefit-icon--blue">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12.59 2.59A2 2 0 0 0 11.17 2H4a2 2 0 0 0-2 2v7.17a2 2 0 0 0 .59 1.41l9 9a2 2 0 0 0 2.82 0l7.17-7.17a2 2 0 0 0 0-2.82l-9-9Z"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linejoin="round"
+                  />
+                  <circle cx="7.5" cy="7.5" r="1.5" fill="currentColor" />
+                </svg>
+              </span>
+              <div class="benefit-copy">
+                <div class="benefit-title">$0</div>
+                <div class="benefit-text">
+                  No One-Time <br />
+                  Onboarding Fee
+                </div>
+              </div>
+            </div>
+
+            <div class="benefit-card">
+              <span class="benefit-icon benefit-icon--green">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M4 4v5h5"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M20 20v-5h-5"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M4.5 9a8 8 0 0 1 13.9-4.6L20 9M4 15l1.6 4.6A8 8 0 0 0 19.5 15"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+              <div class="benefit-copy">
+                <div class="benefit-title">Month-to-Month</div>
+                <div class="benefit-text">
+                  Subscription <br />
+                  Flexibility
+                </div>
+              </div>
+            </div>
+
+            <div class="benefit-card">
+              <span class="benefit-icon benefit-icon--purple">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M4 6h10M17 6h3M4 12h3M9 12h11M4 18h13M20 18h0"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  />
+                  <circle cx="14" cy="6" r="2" fill="currentColor" />
+                  <circle cx="6" cy="12" r="2" fill="currentColor" />
+                  <circle cx="17" cy="18" r="2" fill="currentColor" />
+                </svg>
+              </span>
+              <div class="benefit-copy">
+                <div class="benefit-title">Custom Features</div>
+                <div class="benefit-text">
+                  Built Around Your <br />
+                  Workflow
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-ctas">
+            <a href="#" class="btn-primary"
+              >Book a Demo <span class="btn-arrow">&rarr;</span></a
+            >
+            <a href="#" class="btn-secondary"
+              >See How It Works
+              <span class="btn-play">
+                <svg
+                  width="10"
+                  height="10"
+                  viewBox="0 0 10 10"
+                  fill="currentColor"
+                >
+                  <path d="M1 0.5L9 5L1 9.5V0.5Z" />
+                </svg> </span
+            ></a>
+          </div>
+
+          <div class="hero-reassurance">
+            <span class="reassurance-icon">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 2 4 5v6c0 5 3.4 8.7 8 11 4.6-2.3 8-6 8-11V5l-8-3Z"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M9 12l2 2 4-4"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            No long-term contracts. Cancel anytime.
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="dashboard-card">
+            <div class="dashboard-body">
+              <aside class="dashboard-sidebar">
+                <div class="sidebar-brand">
+                  <img src="assets/logo_icon (1).png" alt="" />
+                  <span>PicknPack</span>
+                </div>
+
+                <div class="sidebar-item active">Dashboard</div>
+                <div class="sidebar-item">Warehouse Dashboard</div>
+                <div class="sidebar-item">Calendar</div>
+                <div class="sidebar-section">
+                  Purchasing <span class="chevron">&#8964;</span>
+                </div>
+                <div class="sidebar-item">Vendors</div>
+                <div class="sidebar-item">Purchase Orders</div>
+                <div class="sidebar-item">Item Receipts</div>
+                <div class="sidebar-item">Reorder Points</div>
+                <div class="sidebar-item">Returns to Vendors</div>
+                <div class="sidebar-section">
+                  Production <span class="chevron">&#8964;</span>
+                </div>
+                <div class="sidebar-item">Builds</div>
+                <div class="sidebar-item">Process</div>
+                <div class="sidebar-item">Job Tracker</div>
+                <div class="sidebar-item">Work Orders</div>
+                <div class="sidebar-section">
+                  Inventory <span class="chevron">&#8964;</span>
+                </div>
+                <div class="sidebar-item">Item Library</div>
+                <div class="sidebar-item">Lot Management</div>
+                <div class="sidebar-item">Adjustments</div>
+                <div class="sidebar-item">Transfers</div>
+                <div class="sidebar-section">
+                  Sales <span class="chevron">&#8964;</span>
+                </div>
+              </aside>
+
+              <div class="dashboard-main">
+                <div class="dashboard-main-header">
+                  <div class="dashboard-title">Dashboard</div>
+                  <div class="dashboard-topbar-icons">
+                    <div class="dashboard-search">
+                      <svg viewBox="0 0 24 24" fill="none">
+                        <circle
+                          cx="11"
+                          cy="11"
+                          r="7"
+                          stroke="currentColor"
+                          stroke-width="1.6"
+                        />
+                        <path
+                          d="m20 20-3.5-3.5"
+                          stroke="currentColor"
+                          stroke-width="1.6"
+                          stroke-linecap="round"
+                        />
+                      </svg>
+                      <span>Search...</span>
+                    </div>
+                    <span class="topbar-icon-btn">
+                      <svg viewBox="0 0 24 24" fill="none">
+                        <path
+                          d="M12 3a6 6 0 0 0-6 6v3.2c0 .5-.2 1-.5 1.4L4 15.5c-.6.8 0 2 1 2h14c1 0 1.6-1.2 1-2l-1.5-1.9c-.3-.4-.5-.9-.5-1.4V9a6 6 0 0 0-6-6Z"
+                          stroke="currentColor"
+                          stroke-width="1.5"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M10 20a2 2 0 0 0 4 0"
+                          stroke="currentColor"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                        />
+                      </svg>
+                    </span>
+                    <span class="topbar-avatar"></span>
+                    <span class="topbar-icon-btn">
+                      <svg viewBox="0 0 24 24" fill="none">
+                        <path
+                          d="M6 4v16M12 4v7M18 4v10"
+                          stroke="currentColor"
+                          stroke-width="1.6"
+                          stroke-linecap="round"
+                        />
+                        <circle
+                          cx="6"
+                          cy="9"
+                          r="2"
+                          fill="#ffffff"
+                          stroke="currentColor"
+                          stroke-width="1.6"
+                        />
+                        <circle
+                          cx="12"
+                          cy="14"
+                          r="2"
+                          fill="#ffffff"
+                          stroke="currentColor"
+                          stroke-width="1.6"
+                        />
+                        <circle
+                          cx="18"
+                          cy="17"
+                          r="2"
+                          fill="#ffffff"
+                          stroke="currentColor"
+                          stroke-width="1.6"
+                        />
+                      </svg>
+                    </span>
+                  </div>
+                </div>
+
+                <div class="stat-row">
+                  <div class="stat-block">
+                    <div class="stat-label">Total Inventory Value</div>
+                    <div class="stat-value">$1,250,000</div>
+                    <div class="stat-trend">&uarr; 12.5% vs last month</div>
+                  </div>
+                  <div class="stat-block">
+                    <div class="stat-label">Open Work Orders</div>
+                    <div class="stat-value">24</div>
+                    <div class="stat-trend">&uarr; 3 vs last week</div>
+                  </div>
+                  <div class="stat-block">
+                    <div class="stat-label">Today's Orders</div>
+                    <div class="stat-value">56</div>
+                    <div class="stat-trend">&uarr; 18 vs yesterday</div>
+                  </div>
+                  <div class="stat-block">
+                    <div class="stat-label">On Hand Quantity</div>
+                    <div class="stat-value">12,540</div>
+                    <div class="stat-trend">&uarr; 8.2% vs last week</div>
+                  </div>
+                </div>
+
+                <div class="panels-row">
+                  <div class="panel-card">
+                    <div class="panel-title">Inventory Summary</div>
+                    <div class="donut-wrap">
+                      <div class="donut-chart"></div>
+                      <ul class="donut-legend">
+                        <li>
+                          <span class="dot dot--blue"></span>
+                          <span class="legend-label">Raw Materials</span>
+                          <b>45%</b>
+                        </li>
+                        <li>
+                          <span class="dot dot--green"></span>
+                          <span class="legend-label">WIP</span>
+                          <b>20%</b>
+                        </li>
+                        <li>
+                          <span class="dot dot--teal"></span>
+                          <span class="legend-label">Finished Goods</span>
+                          <b>25%</b>
+                        </li>
+                        <li>
+                          <span class="dot dot--purple"></span>
+                          <span class="legend-label">Packaging</span>
+                          <b>10%</b>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="panel-card">
+                    <div class="panel-title">
+                      Production Overview
+                      <span class="panel-tag">This Week</span>
+                    </div>
+                    <div class="line-chart">
+                      <div class="line-chart-axis">
+                        <span>100</span><span>50</span><span>0</span>
+                      </div>
+                      <svg viewBox="0 0 200 80" preserveAspectRatio="none">
+                        <line
+                          x1="0"
+                          y1="8"
+                          x2="200"
+                          y2="8"
+                          stroke="#eef1f8"
+                          stroke-width="1"
+                        />
+                        <line
+                          x1="0"
+                          y1="40"
+                          x2="200"
+                          y2="40"
+                          stroke="#eef1f8"
+                          stroke-width="1"
+                        />
+                        <line
+                          x1="0"
+                          y1="72"
+                          x2="200"
+                          y2="72"
+                          stroke="#eef1f8"
+                          stroke-width="1"
+                        />
+                        <path
+                          d="M0,60 C9,60 19,42 28,42 C37,42 47,58 56,58 C65,58 75,30 84,30 C93,30 103,52 112,52 C121,52 131,25 140,25 C149,25 159,48 168,48 C177,48 191,35 200,35 L200,80 L0,80 Z"
+                          fill="#e5edfd"
+                          opacity="0.6"
+                        />
+                        <path
+                          d="M0,60 C9,60 19,42 28,42 C37,42 47,58 56,58 C65,58 75,30 84,30 C93,30 103,52 112,52 C121,52 131,25 140,25 C149,25 159,48 168,48 C177,48 191,35 200,35"
+                          fill="none"
+                          stroke="#a9c0f7"
+                          stroke-width="2"
+                        />
+                        <path
+                          d="M0,55 C9,55 19,35 28,35 C37,35 47,50 56,50 C65,50 75,20 84,20 C93,20 103,45 112,45 C121,45 131,15 140,15 C149,15 159,42 168,42 C177,42 191,25 200,25"
+                          fill="none"
+                          stroke="#1f64f0"
+                          stroke-width="2.5"
+                        />
+                        <g fill="#a9c0f7">
+                          <circle cx="0" cy="60" r="2.6" />
+                          <circle cx="28" cy="42" r="2.6" />
+                          <circle cx="56" cy="58" r="2.6" />
+                          <circle cx="84" cy="30" r="2.6" />
+                          <circle cx="112" cy="52" r="2.6" />
+                          <circle cx="140" cy="25" r="2.6" />
+                          <circle cx="168" cy="48" r="2.6" />
+                          <circle cx="200" cy="35" r="2.6" />
+                        </g>
+                        <g fill="#1f64f0">
+                          <circle cx="0" cy="55" r="2.8" />
+                          <circle cx="28" cy="35" r="2.8" />
+                          <circle cx="56" cy="50" r="2.8" />
+                          <circle cx="84" cy="20" r="2.8" />
+                          <circle cx="112" cy="45" r="2.8" />
+                          <circle cx="140" cy="15" r="2.8" />
+                          <circle cx="168" cy="42" r="2.8" />
+                          <circle cx="200" cy="25" r="2.8" />
+                        </g>
+                      </svg>
+                    </div>
+                    <div class="line-chart-days">
+                      <span>Mon</span><span>Tue</span><span>Wed</span
+                      ><span>Thu</span><span>Fri</span><span>Sat</span
+                      ><span>Sun</span>
+                    </div>
+                  </div>
+
+                  <div class="panel-card">
+                    <div class="panel-title">Recent Orders</div>
+                    <ul class="orders-list">
+                      <li>
+                        <span class="order-id">SO-10051</span
+                        ><span class="order-name">EarthSide Farms</span
+                        ><span class="order-qty">120 cases</span
+                        ><span class="badge badge--progress">In Progress</span>
+                      </li>
+                      <li>
+                        <span class="order-id">SO-10032</span
+                        ><span class="order-name">OMG Pretzels</span
+                        ><span class="order-qty">80 cases</span
+                        ><span class="badge badge--picked">Picked</span>
+                      </li>
+                      <li>
+                        <span class="order-id">SO-10053</span
+                        ><span class="order-name">Seedly Snacks</span
+                        ><span class="order-qty">60 cases</span
+                        ><span class="badge badge--packed">Packed</span>
+                      </li>
+                      <li>
+                        <span class="order-id">SO-10054</span
+                        ><span class="order-name">Amazon FBA</span
+                        ><span class="order-qty">100 cases</span
+                        ><span class="badge badge--pending">Pending</span>
+                      </li>
+                    </ul>
+                    <a href="#" class="panel-link">View All</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-card job-tracker-card">
+            <div class="floating-card-header">
+              <span>Job Tracker</span>
+              <span class="close-x">&times;</span>
+            </div>
+            <div class="job-tracker-body">
+              <div class="job-wo">WO-10032</div>
+              <div class="job-name">Honey Cardamom Cashews</div>
+              <div class="job-progress-label">Progress <span>65%</span></div>
+              <div class="job-progress-bar">
+                <span style="width: 65%"></span>
+              </div>
+              <div class="job-detail-row">
+                <span>Current Step</span><span>Packing</span>
+              </div>
+              <div class="job-detail-row">
+                <span>Line</span><span>Line 2</span>
+              </div>
+              <div class="job-detail-row">
+                <span>Expected Qty</span><span>1,000 units</span>
+              </div>
+              <div class="job-detail-row">
+                <span>Completed</span><span>650 units</span>
+              </div>
+              <div class="job-detail-row">
+                <span>Operator</span><span>Ahmed R.</span>
+              </div>
+              <div class="job-detail-row">
+                <span>Start Time</span><span>8:30 AM</span>
+              </div>
+              <button class="job-update-btn">Update Progress</button>
+            </div>
+          </div>
+
+          <div class="floating-card lot-card">
+            <div class="floating-card-header">
+              <span>Lot Traceability</span>
+              <span class="close-x">&times;</span>
+            </div>
+            <div class="lot-body">
+              <div class="lot-row--highlight">
+                <span class="lot-highlight-icon">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M21 8v8a2 2 0 0 1-1 1.73l-7 4a2 2 0 0 1-2 0l-7-4A2 2 0 0 1 3 16V8a2 2 0 0 1 1-1.73l7-4a2 2 0 0 1 2 0l7 4A2 2 0 0 1 21 8Z"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M3.3 7 12 12l8.7-5M12 12v9"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+                <div>
+                  <span class="lot-label">FG Lot</span>
+                  <span class="lot-value">HC-240501-A</span>
+                </div>
+              </div>
+
+              <div class="lot-timeline">
+                <div class="lot-step">
+                  <span class="lot-node"></span>
+                  <div class="lot-step-content">
+                    <span class="lot-label">Work Order</span>
+                    <span class="lot-value">WO-10032</span>
+                  </div>
+                </div>
+                <div class="lot-step">
+                  <span class="lot-node"></span>
+                  <div class="lot-step-content">
+                    <span class="lot-label">Build</span>
+                    <span class="lot-value">Honey Cardamom Cashews</span>
+                  </div>
+                </div>
+                <div class="lot-step">
+                  <span class="lot-node"></span>
+                  <div class="lot-step-content">
+                    <span class="lot-label">Raw Material Lots</span>
+                    <span class="lot-value"
+                      >CAS-240420-A<br />OIL-240429-B<br />SEA-240501-C</span
+                    >
+                  </div>
+                </div>
+                <div class="lot-step">
+                  <span class="lot-node"></span>
+                  <div class="lot-step-content">
+                    <span class="lot-label">Received From</span>
+                    <span class="lot-value">NutSource Inc.</span>
+                  </div>
+                </div>
+              </div>
+
+              <button class="lot-view-btn">View Full Trace</button>
+            </div>
+          </div>
+
+          <div class="workflow-flow">
+            <svg
+              class="workflow-connector"
+              viewBox="0 0 1200 90"
+              preserveAspectRatio="none"
+            >
+              <path
+                d="M100,90 C100,40 100,20 140,20 L1060,20 C1100,20 1100,40 1100,90"
+                fill="none"
+                stroke="#a9bdf0"
+                stroke-width="2.5"
+                stroke-dasharray="2 10"
+                stroke-linecap="round"
+              />
+              <line
+                x1="300"
+                y1="20"
+                x2="300"
+                y2="90"
+                stroke="#a9bdf0"
+                stroke-width="2.5"
+                stroke-dasharray="2 10"
+                stroke-linecap="round"
+              />
+              <line
+                x1="500"
+                y1="20"
+                x2="500"
+                y2="90"
+                stroke="#a9bdf0"
+                stroke-width="2.5"
+                stroke-dasharray="2 10"
+                stroke-linecap="round"
+              />
+              <line
+                x1="700"
+                y1="20"
+                x2="700"
+                y2="90"
+                stroke="#a9bdf0"
+                stroke-width="2.5"
+                stroke-dasharray="2 10"
+                stroke-linecap="round"
+              />
+              <line
+                x1="900"
+                y1="20"
+                x2="900"
+                y2="90"
+                stroke="#a9bdf0"
+                stroke-width="2.5"
+                stroke-dasharray="2 10"
+                stroke-linecap="round"
+              />
+              <circle cx="140" cy="20" r="4" fill="#a9bdf0" />
+              <circle cx="300" cy="20" r="4" fill="#a9bdf0" />
+              <circle cx="500" cy="20" r="4" fill="#a9bdf0" />
+              <circle cx="700" cy="20" r="4" fill="#a9bdf0" />
+              <circle cx="900" cy="20" r="4" fill="#a9bdf0" />
+              <circle cx="1060" cy="20" r="4" fill="#a9bdf0" />
+            </svg>
+
+            <div class="workflow-row">
+              <div class="workflow-step">
+                <span class="workflow-icon workflow-icon--blue">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M3 4h2l2.4 12.4a2 2 0 0 0 2 1.6h7.2a2 2 0 0 0 2-1.6L20 8H6"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <circle cx="9" cy="20" r="1.3" fill="currentColor" />
+                    <circle cx="17" cy="20" r="1.3" fill="currentColor" />
+                  </svg>
+                </span>
+                <span>Purchase</span>
+              </div>
+              <div class="workflow-step">
+                <span class="workflow-icon workflow-icon--green">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M3 7h10v8H3z"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M13 10h4l3 3v2h-7z"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linejoin="round"
+                    />
+                    <circle cx="7" cy="18" r="1.5" fill="currentColor" />
+                    <circle cx="17" cy="18" r="1.5" fill="currentColor" />
+                  </svg>
+                </span>
+                <span>Receive</span>
+              </div>
+              <div class="workflow-step">
+                <span class="workflow-icon workflow-icon--purple">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M3 20V10l5 3V10l5 3V7l5 3v10H3Z"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M7 20v-3M12 20v-3M17 20v-3"
+                      stroke="currentColor"
+                      stroke-width="1.4"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </span>
+                <span>Produce</span>
+              </div>
+              <div class="workflow-step">
+                <span class="workflow-icon workflow-icon--indigo">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3Z"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M4.5 7.5 12 12l7.5-4.5M12 12v9"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+                <span>Inventory</span>
+              </div>
+              <div class="workflow-step">
+                <span class="workflow-icon workflow-icon--orange">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <rect
+                      x="3"
+                      y="8"
+                      width="18"
+                      height="11"
+                      rx="2"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                    />
+                    <path
+                      d="M8 8V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                    />
+                    <path
+                      d="M3 13h18"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                    />
+                  </svg>
+                </span>
+                <span>Pick &amp; Pack</span>
+              </div>
+              <div class="workflow-step">
+                <span class="workflow-icon workflow-icon--blue">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M3 7h10v8H3z"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M13 10h4l3 3v2h-7z"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linejoin="round"
+                    />
+                    <circle cx="7" cy="18" r="1.5" fill="currentColor" />
+                    <circle cx="17" cy="18" r="1.5" fill="currentColor" />
+                  </svg>
+                </span>
+                <span>Ship</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-card pricing-card">
+            <div class="pricing-card-title">
+              Simple Pricing.<br />Maximum Value.
+            </div>
+            <div class="pricing-tier">
+              <span class="pricing-icon pricing-icon--blue">&#128100;</span>
+              <div>
+                <div class="pricing-amount">$50 <span>/month</span></div>
+                <div class="pricing-desc">1 User</div>
+              </div>
+            </div>
+            <div class="pricing-tier">
+              <span class="pricing-icon pricing-icon--green">&#128101;</span>
+              <div>
+                <div class="pricing-amount">$100 <span>/month</span></div>
+                <div class="pricing-desc">Up to 5 Users</div>
+              </div>
+            </div>
+            <div class="pricing-tier">
+              <span class="pricing-icon pricing-icon--purple">&#11088;</span>
+              <div>
+                <div class="pricing-amount">Enterprise</div>
+                <div class="pricing-desc">Custom Quote</div>
+              </div>
+            </div>
+            <button class="pricing-cta">
+              Start today. Pay monthly.<br />Grow at your pace.
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- // Trust Strip // -->
+
+    <section class="trust-strip">
+      <div class="trust-inner">
+        <div class="trust-inner-content">
+          <h2 class="trust-heading">
+            Built for Manufacturers. Loved by Operations Teams.
+          </h2>
+
+          <div class="trust-badges">
+            <span class="trust-badge">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="10" fill="#1c9a4b" />
+                <path
+                  d="m8 12.5 2.5 2.5L16 9"
+                  stroke="#ffffff"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              All-in-one Platform
+            </span>
+            <span class="trust-badge">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="10" fill="#1c9a4b" />
+                <path
+                  d="m8 12.5 2.5 2.5L16 9"
+                  stroke="#ffffff"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              Real-time Visibility
+            </span>
+            <span class="trust-badge">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="10" fill="#1c9a4b" />
+                <path
+                  d="m8 12.5 2.5 2.5L16 9"
+                  stroke="#ffffff"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              End-to-End Traceability
+            </span>
+            <span class="trust-badge">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="10" fill="#1c9a4b" />
+                <path
+                  d="m8 12.5 2.5 2.5L16 9"
+                  stroke="#ffffff"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              Automated Workflows
+            </span>
+            <span class="trust-badge">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="10" fill="#1c9a4b" />
+                <path
+                  d="m8 12.5 2.5 2.5L16 9"
+                  stroke="#ffffff"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              Scales With You
+            </span>
+          </div>
+        </div>
+
+        <div class="trust-logos">
+          <span class="trust-logos-label"
+            >Trusted by growing manufacturers <br />and 3PLs</span
+          >
+          <div class="trust-logos-row">
+            <span class="trust-logo trust-logo--earthside">EarthSide</span>
+            <span class="trust-logo trust-logo--omg">OMG <b>PRETZELS</b></span>
+            <span class="trust-logo trust-logo--seedly"
+              >SEEDLY
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 3c-4 0-8 3-8 8 0 6 8 10 8 10s8-4 8-10c0-5-4-8-8-8Z"
+                  fill="#1c9a4b"
+                />
+                <path
+                  d="M9 12c1.5 1.5 3.5 1.5 5 0"
+                  stroke="#ffffff"
+                  stroke-width="1.4"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </span>
+            <span class="trust-logo trust-logo--sweetkaram"
+              >Sweet Karam<small>COFFEE</small></span
+            >
+            <span class="trust-logo trust-logo--more">And more...</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefit-bar">
+      <div class="benefit-bar-inner">
+        <span class="benefit-bar-item">
+          <span class="benefit-bar-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path
+                d="M12.59 2.59A2 2 0 0 0 11.17 2H4a2 2 0 0 0-2 2v7.17a2 2 0 0 0 .59 1.41l9 9a2 2 0 0 0 2.82 0l7.17-7.17a2 2 0 0 0 0-2.82l-9-9Z"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linejoin="round"
+              />
+              <circle cx="7.5" cy="7.5" r="1.5" fill="currentColor" />
+            </svg>
+          </span>
+          No One-Time Onboarding Fee
+        </span>
+
+        <span class="benefit-bar-divider"></span>
+
+        <span class="benefit-bar-item">
+          <span class="benefit-bar-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path
+                d="M4 4v5h5"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M20 20v-5h-5"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M4.5 9a8 8 0 0 1 13.9-4.6L20 9M4 15l1.6 4.6A8 8 0 0 0 19.5 15"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          Month-to-Month Subscriptions
+        </span>
+
+        <span class="benefit-bar-divider"></span>
+
+        <span class="benefit-bar-item">
+          <span class="benefit-bar-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <rect
+                x="3"
+                y="4"
+                width="18"
+                height="16"
+                rx="2"
+                stroke="currentColor"
+                stroke-width="1.6"
+              />
+              <path
+                d="M3 9h18M8 4v5"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+            </svg>
+          </span>
+          Custom Features for Your Workflow
+        </span>
+
+        <span class="benefit-bar-divider"></span>
+
+        <span class="benefit-bar-item">
+          <span class="benefit-bar-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path
+                d="M12 2 4 5v6c0 5 3.4 8.7 8 11 4.6-2.3 8-6 8-11V5l-8-3Z"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M9 12l2 2 4-4"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          Cancel Anytime
+        </span>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <img
+              src="assets/logo_icon (1).png"
+              alt="PicknPack icon"
+              class="footer-logo-icon"
+            />
+            <span class="footer-logo-text">PicknPack</span>
+          </a>
+          <p class="footer-desc">
+            The all-in-one platform to automate inventory, production, and
+            operations for manufacturers and 3PLs.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Pages</h4>
+          <a href="features.html">Features</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="blog.html">Blogs</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Solutions</h4>
+          <a href="#">Manufacturers</a>
+          <a href="#">3PL Providers</a>
+          <a href="#">Co-Packers</a>
+          <a href="#">D2C Brands</a>
+          <a href="#">Distributors</a>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Company</h4>
+          <a href="about_us.html">About Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Connect</h4>
+          <div class="footer-social">
+            <a href="#" class="footer-social-icon" aria-label="X (Twitter)">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231ZM17.083 19.77h1.833L7.084 4.126H5.117Z"
+                />
+              </svg>
+            </a>
+            <a href="#" class="footer-social-icon" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect
+                  x="3"
+                  y="3"
+                  width="18"
+                  height="18"
+                  rx="5"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                />
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="4"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                />
+                <circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" />
+              </svg>
+            </a>
+            <a href="#" class="footer-social-icon" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M14 21v-7h2.5l.5-3.2h-3V8.6c0-.9.3-1.6 1.7-1.6H17V4.1C16.6 4 15.6 4 14.5 4 12 4 10.3 5.5 10.3 8.2v2.6H8V14h2.3v7Z"
+                />
+              </svg>
+            </a>
+            <a href="#" class="footer-social-icon" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M6.94 8.5H3.56V20h3.38ZM5.25 3.5a1.96 1.96 0 1 0 0 3.92 1.96 1.96 0 0 0 0-3.92ZM20.5 20v-6.4c0-3.43-1.83-5.03-4.27-5.03-1.97 0-2.85 1.08-3.34 1.84V8.5H9.5c.05 1 0 11.5 0 11.5h3.39v-6.42c0-.34.02-.69.13-.94.27-.68.9-1.38 1.95-1.38 1.38 0 1.93 1.05 1.93 2.58V20Z"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-bottom">© 2026 PicknPack. All rights reserved.</div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
